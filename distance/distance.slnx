@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="distance/distance.vcxproj" Id="a7050a54-22de-4728-9eba-54be15bc4b60" />
+</Solution>
